@@ -2,6 +2,8 @@
 
 A team research project completed through **Frontier Technology Institute in summer 2026** and presented at the **Frontier Technology Institute High School Research Symposium on August 7, 2026**.
 
+**[Run demo](https://colab.research.google.com/github/lukaskazmierczak/GHZ-Generator-Rodrigo-/blob/main/Hybrid_QKD_Demo.ipynb)** · [Read paper](https://drive.google.com/file/d/1KXEhbKR9iyUk3PEXO8ZVtecYkxy8EY1d/view) · [Watch presentation](https://drive.google.com/file/d/10WjUZJJ8cntNHcyiHSTgBbIXgUdVbpCj/view)
+
 ## About the project
 
 Quantum key distribution (QKD) uses quantum states to help people share a secret key and check for possible eavesdropping. In our research, we explored a way to combine two QKD models into a functional hybrid model with the goal of improving security. Our research question was:
