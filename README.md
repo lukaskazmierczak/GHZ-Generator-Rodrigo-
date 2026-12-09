@@ -140,4 +140,4 @@ Our project built on ideas from:
 
 AI assisted with drafting this README, including summaries of the paper, presentation, and repository files. The team reviewed and edited the draft for accuracy before publishing it on GitHub. This assistance was for the documentation and does not describe how the research or code was created.
 
-The Colab demo notebook (Hybrid_QKD_Demo.ipynb) was added in December 2026 with AI help. It runs the team's original summer 2026 code. The only change to that code was fixing one typo in quantum_coinflip.py so it would run.
+The Colab demo notebook (Hybrid_QKD_Demo.ipynb) was added in December 2026 with AI help. It runs the team's original summer 2026 code. The only change to that code was fixing one typo in quantum_coinflip.py. The final hybrid model never used the coin flip function, so the typo did not affect any results, but the notebook needed the fix to show the coin flip.
