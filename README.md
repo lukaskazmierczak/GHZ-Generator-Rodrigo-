@@ -10,7 +10,7 @@ Quantum key distribution (QKD) uses quantum states to help people share a secret
 
 **To what extent is our hybrid QKD model able to prevent eavesdroppers from intercepting data?**
 
-While previous approaches used a quantum coin flip to randomly choose between the two QKD types, our model generates a key from each and combines their matching bits. We also studied how simulated eavesdropping and noise affect the model.
+Our model generates a key from each QKD type and combines their matching bits. We also studied how simulated eavesdropping and noise affect the model.
 
 This repository contains the Python code and experiments we developed during the project.
 
@@ -74,7 +74,6 @@ These describe the team's code as a whole. Each student's work should be identif
 | [noise_and_qkd_with_ghz.py](noise_and_qkd_with_ghz.py) | Additional GHZ simulations with noise and modeled eavesdropping. |
 | [ghz_group_b92_qkd.py](ghz_group_b92_qkd.py) | An earlier B92 experiment that prints circuits and measurements. |
 | [bitflip_noise.py](bitflip_noise.py),<br>[depolarization_noise.py](depolarization_noise.py) | Short examples of adding noise to an existing circuit. |
-| [quantum_coinflip.py](quantum_coinflip.py) | An example of previous models. Rather than combining the protocols, the models randomly selected a model to use each time. The hybrid model imports this file but does not use its function. |
 
 `QKD_with_GHZ.ipynb` is currently empty. Use the Python files to view the code. Some files also contain links to the original Colab notebooks; access depends on their sharing settings.
 
@@ -101,10 +100,10 @@ Some files were exported from Colab, and some are short experiments that need an
 
 | Team member | Work completed |
 | --- | --- |
-| Lukas Kazmierczak — [ORCID](https://orcid.org/0009-0004-7682-0854) | Wrote the code for all B92 QKD files<br>Wrote the code for the final Hybrid QKD protocol<br>61 out of 81 GitHub contributions<br>Wrote the code for the quantum coinflip<br>Significant troubleshooting for GHZ QKD files |
+| Lukas Kazmierczak — [ORCID](https://orcid.org/0009-0004-7682-0854) | Wrote the code for all B92 QKD files<br>Wrote the code for the final Hybrid QKD protocol<br>61 out of 81 GitHub contributions<br>Significant troubleshooting for GHZ QKD files |
 | Aamir Adenwalla – [ORCID](https://orcid.org/0009-0008-9509-7760) | Ran extensive testing on preliminary GHZ, B92, and hybrid protocols<br>Debugged and decluttered all the main protocol file<br>Converted outputs of all three protocols into readable outputs |
 | Vikrant Bhattacharjee | Wrote the code for all GHZ QKD files<br>Wrote the code for all noise files<br>Wrote the code for all GHZ eavesdropper files<br>Assisted with other eavesdropper testing codes |
-| Junwoo Kim | Wrote code for parts of both GHZ and B92 QKD files<br>Debugged both files and noise implementations<br>Helped organize group work and keep timelines<br>Wrote code for quantum coinflip |
+| Junwoo Kim | Wrote code for parts of both GHZ and B92 QKD files<br>Debugged both files and noise implementations<br>Helped organize group work and keep timelines |
 
 ## Supervision and support
 
